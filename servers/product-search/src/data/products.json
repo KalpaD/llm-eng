@@ -1,0 +1,97 @@
+[
+  {
+    "id": "p001",
+    "name": "Wireless Bluetooth Headphones",
+    "description": "High-quality wireless headphones with active noise cancellation",
+    "price": 199.99,
+    "category": "Electronics",
+    "brand": "TechSound",
+    "rating": 4.5,
+    "reviewCount": 1250,
+    "inStock": true,
+    "images": ["headphones_1.jpg", "headphones_2.jpg"],
+    "specifications": {
+      "batteryLife": "30 hours",
+      "wireless": true,
+      "noiseCancellation": true,
+      "weight": "250g"
+    },
+    "tags": ["wireless", "bluetooth", "noise-cancellation", "music"]
+  },
+  {
+    "id": "p002", 
+    "name": "Smart Fitness Watch",
+    "description": "Advanced fitness tracker with heart rate monitoring and GPS",
+    "price": 299.99,
+    "category": "Electronics",
+    "brand": "FitTech",
+    "rating": 4.3,
+    "reviewCount": 890,
+    "inStock": true,
+    "images": ["watch_1.jpg", "watch_2.jpg"],
+    "specifications": {
+      "batteryLife": "7 days",
+      "waterResistant": true,
+      "gps": true,
+      "heartRate": true
+    },
+    "tags": ["fitness", "smartwatch", "gps", "health"]
+  },
+  {
+    "id": "p003",
+    "name": "Professional Coffee Maker",
+    "description": "Programmable coffee maker with thermal carafe",
+    "price": 149.99,
+    "category": "Kitchen",
+    "brand": "BrewMaster",
+    "rating": 4.7,
+    "reviewCount": 2100,
+    "inStock": false,
+    "images": ["coffee_1.jpg", "coffee_2.jpg"],
+    "specifications": {
+      "capacity": "12 cups",
+      "programmable": true,
+      "thermalCarafe": true,
+      "autoShutoff": true
+    },
+    "tags": ["coffee", "kitchen", "programmable", "thermal"]
+  },
+  {
+    "id": "p004",
+    "name": "Gaming Mechanical Keyboard",
+    "description": "RGB backlit mechanical keyboard for gaming",
+    "price": 129.99,
+    "category": "Electronics",
+    "brand": "GameTech",
+    "rating": 4.4,
+    "reviewCount": 750,
+    "inStock": true,
+    "images": ["keyboard_1.jpg", "keyboard_2.jpg"],
+    "specifications": {
+      "switches": "Cherry MX Blue",
+      "backlit": "RGB",
+      "wireless": false,
+      "programmable": true
+    },
+    "tags": ["gaming", "mechanical", "rgb", "keyboard"]
+  },
+  {
+    "id": "p005",
+    "name": "Portable Bluetooth Speaker",
+    "description": "Waterproof portable speaker with 20-hour battery life",
+    "price": 79.99,
+    "category": "Electronics",
+    "brand": "SoundWave",
+    "rating": 4.2,
+    "reviewCount": 1500,
+    "inStock": true,
+    "images": ["speaker_1.jpg", "speaker_2.jpg"],
+    "specifications": {
+      "batteryLife": "20 hours",
+      "waterproof": "IPX7",
+      "bluetooth": "5.0",
+      "power": "20W"
+    },
+    "tags": ["portable", "bluetooth", "waterproof", "speaker"]
+  }
+]

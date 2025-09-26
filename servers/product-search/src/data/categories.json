@@ -1,0 +1,20 @@
+[
+  {
+    "id": "electronics",
+    "name": "Electronics",
+    "description": "Consumer electronics and gadgets",
+    "subcategories": ["audio", "computers", "mobile", "gaming"]
+  },
+  {
+    "id": "kitchen",
+    "name": "Kitchen & Home",
+    "description": "Kitchen appliances and home goods",
+    "subcategories": ["appliances", "cookware", "storage"]
+  },
+  {
+    "id": "fitness",
+    "name": "Health & Fitness",
+    "description": "Fitness equipment and health products",
+    "subcategories": ["wearables", "equipment", "supplements"]
+  }
+]
