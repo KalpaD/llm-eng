@@ -1,0 +1,28 @@
+{
+  "name": "shopping-assistant-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for intelligent shopping assistance",
+  "type": "module",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "tsc && mkdir -p build/data && cp src/data/*.json build/data/",
+    "start": "node build/index.js",
+    "dev": "tsc --watch",
+    "test-data": "node build/test-data-loading.js",
+    "test-recommendations": "node build/test-recommendation-engine.js",
+    "test-comparison": "node build/test-product-comparison.js",
+    "test-filtering": "node build/test-smart-filtering.js",
+    "test-server": "node build/test-server.js"
+  },
+  "keywords": ["mcp", "shopping", "assistant", "recommendations"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.2",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

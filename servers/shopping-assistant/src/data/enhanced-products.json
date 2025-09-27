@@ -1,0 +1,202 @@
+[
+  {
+    "id": "p001",
+    "name": "Wireless Bluetooth Headphones",
+    "description": "High-quality wireless headphones with active noise cancellation",
+    "price": 199.99,
+    "category": "Electronics",
+    "subcategory": "Audio",
+    "brand": "TechSound",
+    "rating": 4.5,
+    "reviewCount": 1250,
+    "inStock": true,
+    "images": ["headphones_1.jpg", "headphones_2.jpg"],
+    "specifications": {
+      "batteryLife": "30 hours",
+      "wireless": true,
+      "noiseCancellation": true,
+      "weight": "250g",
+      "driverSize": "40mm",
+      "frequency": "20Hz-20kHz"
+    },
+    "tags": ["wireless", "bluetooth", "noise-cancellation", "music"],
+    "pros": [
+      "Excellent noise cancellation",
+      "Long battery life", 
+      "Comfortable for extended use",
+      "Great sound quality"
+    ],
+    "cons": [
+      "Slightly heavy",
+      "Expensive compared to alternatives"
+    ],
+    "targetAudience": ["music lovers", "commuters", "professionals"],
+    "compatibility": ["iOS", "Android", "Windows", "Mac"],
+    "warranty": "2 years",
+    "priceHistory": [
+      {"date": "2024-01-01", "price": 249.99},
+      {"date": "2024-06-01", "price": 219.99},
+      {"date": "2024-09-01", "price": 199.99}
+    ]
+  },
+  {
+    "id": "p002", 
+    "name": "Smart Fitness Watch",
+    "description": "Advanced fitness tracker with heart rate monitoring and GPS",
+    "price": 299.99,
+    "category": "Electronics",
+    "subcategory": "Wearables",
+    "brand": "FitTech",
+    "rating": 4.3,
+    "reviewCount": 890,
+    "inStock": true,
+    "images": ["watch_1.jpg", "watch_2.jpg"],
+    "specifications": {
+      "batteryLife": "7 days",
+      "waterResistant": true,
+      "gps": true,
+      "heartRate": true,
+      "display": "AMOLED",
+      "connectivity": "Bluetooth 5.0"
+    },
+    "tags": ["fitness", "smartwatch", "gps", "health"],
+    "pros": [
+      "Accurate heart rate monitoring",
+      "Long battery life",
+      "Waterproof for swimming",
+      "Comprehensive fitness tracking"
+    ],
+    "cons": [
+      "Limited app ecosystem",
+      "Occasional GPS inaccuracy"
+    ],
+    "targetAudience": ["fitness enthusiasts", "athletes", "health-conscious users"],
+    "compatibility": ["iOS", "Android"],
+    "warranty": "1 year",
+    "priceHistory": [
+      {"date": "2024-01-01", "price": 349.99},
+      {"date": "2024-05-01", "price": 329.99},
+      {"date": "2024-08-01", "price": 299.99}
+    ]
+  },
+  {
+    "id": "p003",
+    "name": "Professional Coffee Maker",
+    "description": "Programmable coffee maker with thermal carafe",
+    "price": 149.99,
+    "category": "Kitchen",
+    "subcategory": "Appliances",
+    "brand": "BrewMaster",
+    "rating": 4.7,
+    "reviewCount": 2100,
+    "inStock": false,
+    "images": ["coffee_1.jpg", "coffee_2.jpg"],
+    "specifications": {
+      "capacity": "12 cups",
+      "programmable": true,
+      "thermalCarafe": true,
+      "autoShutoff": true,
+      "filterType": "Permanent gold-tone",
+      "dimensions": "14 x 8 x 14 inches"
+    },
+    "tags": ["coffee", "kitchen", "programmable", "thermal"],
+    "pros": [
+      "Excellent temperature control",
+      "Easy to program",
+      "Thermal carafe keeps coffee hot for hours",
+      "Durable construction"
+    ],
+    "cons": [
+      "Takes up counter space",
+      "Carafe can be difficult to clean"
+    ],
+    "targetAudience": ["coffee enthusiasts", "busy professionals", "households"],
+    "compatibility": ["Standard electrical outlets"],
+    "warranty": "3 years",
+    "priceHistory": [
+      {"date": "2024-01-01", "price": 179.99},
+      {"date": "2024-04-01", "price": 159.99},
+      {"date": "2024-07-01", "price": 149.99}
+    ]
+  },
+  {
+    "id": "p004",
+    "name": "Gaming Mechanical Keyboard",
+    "description": "RGB backlit mechanical keyboard for gaming",
+    "price": 129.99,
+    "category": "Electronics",
+    "subcategory": "Gaming",
+    "brand": "GameTech",
+    "rating": 4.4,
+    "reviewCount": 750,
+    "inStock": true,
+    "images": ["keyboard_1.jpg", "keyboard_2.jpg"],
+    "specifications": {
+      "switches": "Cherry MX Blue",
+      "backlit": "RGB",
+      "wireless": false,
+      "programmable": true,
+      "nKeyRollover": true,
+      "material": "Aluminum and ABS"
+    },
+    "tags": ["gaming", "mechanical", "rgb", "keyboard"],
+    "pros": [
+      "Satisfying tactile feedback",
+      "Customizable RGB lighting",
+      "Durable construction",
+      "Programmable macros"
+    ],
+    "cons": [
+      "Loud key clicks",
+      "No wrist rest included"
+    ],
+    "targetAudience": ["gamers", "programmers", "typing enthusiasts"],
+    "compatibility": ["Windows", "Mac", "Linux"],
+    "warranty": "2 years",
+    "priceHistory": [
+      {"date": "2024-01-01", "price": 149.99},
+      {"date": "2024-03-01", "price": 139.99},
+      {"date": "2024-06-01", "price": 129.99}
+    ]
+  },
+  {
+    "id": "p005",
+    "name": "Portable Bluetooth Speaker",
+    "description": "Waterproof portable speaker with 20-hour battery life",
+    "price": 79.99,
+    "category": "Electronics",
+    "subcategory": "Audio",
+    "brand": "SoundWave",
+    "rating": 4.2,
+    "reviewCount": 1500,
+    "inStock": true,
+    "images": ["speaker_1.jpg", "speaker_2.jpg"],
+    "specifications": {
+      "batteryLife": "20 hours",
+      "waterproof": "IPX7",
+      "bluetooth": "5.0",
+      "power": "20W",
+      "dimensions": "7 x 3 x 3 inches",
+      "weight": "1.5 lbs"
+    },
+    "tags": ["portable", "bluetooth", "waterproof", "speaker"],
+    "pros": [
+      "Impressive sound for its size",
+      "Truly waterproof",
+      "Long battery life",
+      "Durable design"
+    ],
+    "cons": [
+      "Bass could be stronger",
+      "No speakerphone functionality"
+    ],
+    "targetAudience": ["travelers", "outdoor enthusiasts", "casual listeners"],
+    "compatibility": ["Any Bluetooth device"],
+    "warranty": "1 year",
+    "priceHistory": [
+      {"date": "2024-01-01", "price": 99.99},
+      {"date": "2024-05-01", "price": 89.99},
+      {"date": "2024-08-01", "price": 79.99}
+    ]
+  }
+]

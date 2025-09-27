@@ -1,0 +1,24 @@
+# Node.js dependencies
+node_modules
+npm-debug.log
+
+# Build output
+build
+
+# Version control
+.git
+.gitignore
+
+# Editor files
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test files
+**/test-*.ts
+**/test-*.js
